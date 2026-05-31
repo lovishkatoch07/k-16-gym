@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Space Grotesk", sans-serif;
+  
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-glow: glow 2s ease-in-out infinite alternate;
+
+  /* Rebrand Emerald classes to Power Red (#E53935) */
+  --color-emerald-50: #ffebee;
+  --color-emerald-100: #ffcdd2;
+  --color-emerald-200: #ef9a9a;
+  --color-emerald-300: #e57373;
+  --color-emerald-400: #ef5350;
+  --color-emerald-500: #e53935; /* Power Red */
+  --color-emerald-600: #d32f2f;
+  --color-emerald-700: #c62828;
+  --color-emerald-800: #b71c1c;
+  --color-emerald-900: #7f0000;
+  --color-emerald-950: #420808;
+
+  /* Rebrand Teal classes to Glow Highlights Orange (#FF6B35) */
+  --color-teal-50: #fff3e0;
+  --color-teal-100: #ffe0b2;
+  --color-teal-200: #ffcc80;
+  --color-teal-300: #ffb74d;
+  --color-teal-400: #ffa726;
+  --color-teal-500: #ff6b35; /* Glow Highlights */
+  --color-teal-600: #f57c00;
+  --color-teal-700: #e65100;
+  --color-teal-800: #d84315;
+  --color-teal-900: #bf360c;
+  --color-teal-950: #4e1a06;
+
+  /* Rebrand Cyan to sleek neutral grays to preserve gradient design */
+  --color-cyan-50: #fafafa;
+  --color-cyan-100: #f5f5f5;
+  --color-cyan-200: #e5e5e5;
+  --color-cyan-300: #d4d4d4;
+  --color-cyan-400: #a3a3a3;
+  --color-cyan-500: #737373;
+  --color-cyan-600: #525252;
+  --color-cyan-700: #404040;
+  --color-cyan-800: #262626;
+  --color-cyan-900: #171717;
+  --color-cyan-950: #0a0a0a;
+}
+
+@layer utilities {
+  /* Premium Glassmorphism */
+  .glass-card {
+    background: rgba(18, 18, 18, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  
+  .glass-card-hover {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .glass-card-hover:hover {
+    background: rgba(26, 20, 20, 0.85);
+    border-color: rgba(229, 57, 53, 0.35);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.9), 0 0 20px -3px rgba(255, 107, 53, 0.15);
+    transform: translateY(-4px);
+  }
+  
+  /* Power Red & Glow Highlights Orange Glow Text */
+  .text-glow-emerald {
+    text-shadow: 0 0 20px rgba(229, 57, 53, 0.45);
+  }
+  
+  .text-glow-teal {
+    text-shadow: 0 0 20px rgba(255, 107, 53, 0.45);
+  }
+
+  .bg-radial-gradient {
+    background: radial-gradient(circle at 50% 50%, rgba(229, 57, 53, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+  }
+  
+  .bg-radial-hero {
+    background: radial-gradient(circle at 80% 20%, rgba(255, 107, 53, 0.12) 0%, rgba(0, 0, 0, 0) 60%);
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #080808;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #221212;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a1a1a;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
